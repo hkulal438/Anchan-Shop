@@ -1946,7 +1946,7 @@ export const products = [
     "mrp": 1020
    }
   ],
-  "image": null,
+  "image": "/products/noni-syrup.webp",
   "imageBg": null
  },
  {
@@ -3179,7 +3179,7 @@ export const products = [
     "mrp": 745
    }
   ],
-  "image": null,
+  "image": "/products/ardraka-khandavaleha.webp",
   "imageBg": null
  },
  {
@@ -3241,7 +3241,7 @@ export const products = [
     "mrp": 765
    }
   ],
-  "image": null,
+  "image": "/products/badam-rasayana.webp",
   "imageBg": null
  },
  {
@@ -3270,7 +3270,7 @@ export const products = [
     "mrp": 300
    }
   ],
-  "image": null,
+  "image": "/products/bilwadi-leha.webp",
   "imageBg": null
  },
  {
@@ -3425,7 +3425,7 @@ export const products = [
     "mrp": 320
    }
   ],
-  "image": null,
+  "image": "/products/dehapushti-rasayana.webp",
   "imageBg": null
  },
  {
@@ -3456,7 +3456,7 @@ export const products = [
     "mrp": 405
    }
   ],
-  "image": null,
+  "image": "/products/haritaki-kanda.webp",
   "imageBg": null
  },
  {
@@ -3485,7 +3485,7 @@ export const products = [
     "mrp": 205
    }
   ],
-  "image": null,
+  "image": "/products/kooshmanda-rasayana.webp",
   "imageBg": null
  },
  {
@@ -3519,7 +3519,7 @@ export const products = [
     "mrp": 450
    }
   ],
-  "image": null,
+  "image": "/products/shatavari-rasayana.webp",
   "imageBg": null
  },
  {
@@ -3546,7 +3546,7 @@ export const products = [
     "mrp": 210
    }
   ],
-  "image": null,
+  "image": "/products/saubhagya-shunti-leha.webp",
   "imageBg": null
  },
  {
@@ -6514,7 +6514,7 @@ export const products = [
     "mrp": 1875
    }
   ],
-  "image": null,
+  "image": "/products/oma-sathva-ajamoda-arka.webp",
   "imageBg": null
  },
  {
@@ -6560,7 +6560,7 @@ export const products = [
     "mrp": 1715
    }
   ],
-  "image": null,
+  "image": "/products/amritha-sathva.webp",
   "imageBg": null
  },
  {
