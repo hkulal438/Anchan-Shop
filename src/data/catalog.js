@@ -3584,7 +3584,7 @@ export const products = [
     "mrp": 720
    }
   ],
-  "image": null,
+  "image": "/products/abyanjana-taila.webp",
   "imageBg": null
  },
  {
@@ -3617,7 +3617,7 @@ export const products = [
     "mrp": 550
    }
   ],
-  "image": null,
+  "image": "/products/aditya-paka-taila.webp",
   "imageBg": null
  },
  {
@@ -3654,7 +3654,7 @@ export const products = [
     "mrp": 3200
    }
   ],
-  "image": null,
+  "image": "/products/agni-taila.webp",
   "imageBg": null
  },
  {
@@ -3696,7 +3696,7 @@ export const products = [
     "mrp": 3200
    }
   ],
-  "image": null,
+  "image": "/products/amla-hair-oil.webp",
   "imageBg": null
  },
  {
@@ -3761,7 +3761,7 @@ export const products = [
     "mrp": 3430
    }
   ],
-  "image": null,
+  "image": "/products/asana-bilwadi-taila.webp",
   "imageBg": null
  },
  {
@@ -3799,7 +3799,7 @@ export const products = [
     "mrp": 4075
    }
   ],
-  "image": null,
+  "image": "/products/ashwagandha-balalakshadi-taila.webp",
   "imageBg": null
  },
  {
@@ -4010,7 +4010,7 @@ export const products = [
     "mrp": 875
    }
   ],
-  "image": null,
+  "image": "/products/chandanadi-thaila.webp",
   "imageBg": null
  },
  {
@@ -4054,7 +4054,7 @@ export const products = [
     "mrp": 4060
    }
   ],
-  "image": null,
+  "image": "/products/dhanvanthara-taila.webp",
   "imageBg": null
  },
  {
@@ -4176,7 +4176,7 @@ export const products = [
     "mrp": 720
    }
   ],
-  "image": null,
+  "image": "/products/kanaka-taila.webp",
   "imageBg": null
  },
  {
@@ -4320,7 +4320,7 @@ export const products = [
     "mrp": 1120
    }
   ],
-  "image": null,
+  "image": "/products/maha-masha-taila.webp",
   "imageBg": null
  },
  {
@@ -4366,7 +4366,7 @@ export const products = [
     "mrp": 4760
    }
   ],
-  "image": null,
+  "image": "/products/mahanarayana-thaila.webp",
   "imageBg": null
  },
  {
@@ -4408,7 +4408,7 @@ export const products = [
     "mrp": 3430
    }
   ],
-  "image": null,
+  "image": "/products/mahavishagarbha-taila.webp",
   "imageBg": null
  },
  {
@@ -4446,7 +4446,7 @@ export const products = [
     "mrp": 835
    }
   ],
-  "image": null,
+  "image": "/products/manjistadi-taila.webp",
   "imageBg": null
  },
  {
@@ -4483,7 +4483,7 @@ export const products = [
     "mrp": 1615
    }
   ],
-  "image": null,
+  "image": "/products/neelabhringadi-taila.webp",
   "imageBg": null
  },
  {
@@ -4518,7 +4518,7 @@ export const products = [
     "mrp": 755
    }
   ],
-  "image": null,
+  "image": "/products/nirgundi-taila.webp",
   "imageBg": null
  },
  {
@@ -4604,7 +4604,7 @@ export const products = [
     "mrp": 3430
    }
   ],
-  "image": null,
+  "image": "/products/pinda-taila.webp",
   "imageBg": null
  },
  {
@@ -4684,7 +4684,7 @@ export const products = [
     "mrp": 5170
    }
   ],
-  "image": null,
+  "image": "/products/sugandha-thaila.webp",
   "imageBg": null
  },
  {
@@ -4722,7 +4722,7 @@ export const products = [
     "mrp": 4760
    }
   ],
-  "image": null,
+  "image": "/products/sukumara-taila.webp",
   "imageBg": null
  },
  {
@@ -4743,7 +4743,7 @@ export const products = [
     "mrp": 190
    }
   ],
-  "image": null,
+  "image": "/products/sunidra-thaila.webp",
   "imageBg": null
  },
  {
@@ -4818,7 +4818,7 @@ export const products = [
     "mrp": 880
    }
   ],
-  "image": null,
+  "image": "/products/yastimadhuka-taila.webp",
   "imageBg": null
  },
  {
