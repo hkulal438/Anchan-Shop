@@ -21,23 +21,6 @@ export function QtyStepper({ line }) {
   );
 }
 
-export function FreeDeliveryMeter({ subtotal }) {
-  const goal = SHOP.freeDeliveryAbove;
-  const left = Math.max(0, goal - subtotal);
-  const pct = Math.min(100, (subtotal / goal) * 100);
-  return (
-    <div className="meter">
-      <p>
-        {left > 0 ? (
-          <>Add <strong>{formatPrice(left)}</strong> more for free delivery</>
-        ) : (
-          <>Your order qualifies for <strong>free delivery</strong></>
-        )}
-      </p>
-      <div className="meter-track"><span style={{ width: `${pct}%` }} /></div>
-    </div>
-  );
-}
 
 export default function CartDrawer() {
   const { items, subtotal, open, setOpen, remove } = useCart();
@@ -75,7 +58,6 @@ export default function CartDrawer() {
           </div>
         ) : (
           <>
-            <FreeDeliveryMeter subtotal={subtotal} />
             <ul className="drawer-list">
               {items.map((l) => (
                 <li key={l.id + l.size} className="line">

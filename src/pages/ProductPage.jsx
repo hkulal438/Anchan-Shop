@@ -126,7 +126,6 @@ export default function ProductPage() {
           )}
 
           <ul className="pdp-perks">
-            {!isConsultOnly(product) && <li><Icon name="truck" size={18} /> Free delivery above {formatPrice(SHOP.freeDeliveryAbove)}</li>}
             <li><Icon name="shield" size={18} /> Made in our GMP-certified unit</li>
           </ul>
         </div>

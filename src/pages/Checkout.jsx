@@ -3,7 +3,7 @@ import { Link } from "react-router-dom";
 
 import Icon, { WhatsAppIcon } from "../components/Icons";
 import ProductImage from "../components/ProductImage";
-import { FreeDeliveryMeter, QtyStepper } from "../components/CartDrawer";
+import { QtyStepper } from "../components/CartDrawer";
 import { useCart } from "../context/CartContext";
 import { newOrderRef, orderLink, saveOrder } from "../utils/whatsapp";
 import { SHOP, formatPrice } from "../config";
@@ -17,7 +17,7 @@ export default function Checkout() {
   const [sent, setSent] = useState(false);
   const [ref, setRef] = useState("");
 
-  const delivery = subtotal >= SHOP.freeDeliveryAbove ? 0 : null;
+  const delivery = null; // delivery charge is confirmed on WhatsApp
 
   const set = (k) => (e) => setForm((f) => ({ ...f, [k]: e.target.value }));
 
@@ -132,7 +132,6 @@ export default function Checkout() {
 
         <aside className="summary">
           <h2>Order summary</h2>
-          <FreeDeliveryMeter subtotal={subtotal} />
           <ul className="summary-list">
             {items.map((l) => (
               <li key={l.id + l.size} className="line">
@@ -153,7 +152,7 @@ export default function Checkout() {
           </ul>
           <dl className="summary-totals">
             <div><dt>Subtotal</dt><dd>{formatPrice(subtotal)}</dd></div>
-            <div><dt>Delivery</dt><dd>{delivery === 0 ? "Free" : "Confirmed on WhatsApp"}</dd></div>
+            <div><dt>Delivery</dt><dd>Confirmed on WhatsApp</dd></div>
             <div className="summary-grand"><dt>Total</dt><dd>{formatPrice(subtotal)}{delivery === 0 ? "" : " + delivery"}</dd></div>
           </dl>
         </aside>

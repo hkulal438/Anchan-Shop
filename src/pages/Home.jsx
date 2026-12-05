@@ -87,7 +87,7 @@ export default function Home() {
       {/* ================= TRUST STRIP ================= */}
       <section className="trust">
         <div className="container trust-grid">
-          <div><Icon name="truck" size={26} /><p><strong>Free delivery</strong><span>on orders above {formatPrice(SHOP.freeDeliveryAbove)}</span></p></div>
+          <div><Icon name="leaf" size={26} /><p><strong>Doctor guidance</strong><span>consult Dr. N. T. Anchan</span></p></div>
           <div><WhatsAppIcon size={24} /><p><strong>Order on WhatsApp</strong><span>we confirm every order personally</span></p></div>
           <div><Icon name="shield" size={26} /><p><strong>GMP certified</strong><span>made in our own unit</span></p></div>
           <div><Icon name="scroll" size={26} /><p><strong>Classical texts</strong><span>authentic formulations</span></p></div>

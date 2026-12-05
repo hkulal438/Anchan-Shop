@@ -24,8 +24,6 @@ export const SHOP = {
     youtube: "",
   },
 
-  // Orders at or above this value are delivered free (₹)
-  freeDeliveryAbove: 499,
 
   since: 1983,
 };
