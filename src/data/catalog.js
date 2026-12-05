@@ -3971,7 +3971,7 @@ export const products = [
     "mrp": 3785
    }
   ],
-  "image": null,
+  "image": "/products/brahmi-taila.webp",
   "imageBg": null
  },
  {
@@ -4096,7 +4096,7 @@ export const products = [
     "mrp": 5150
    }
   ],
-  "image": null,
+  "image": "/products/himasagara-taila.webp",
   "imageBg": null
  },
  {
@@ -4139,7 +4139,7 @@ export const products = [
     "mrp": 4690
    }
   ],
-  "image": null,
+  "image": "/products/jathyadi-taila.webp",
   "imageBg": null
  },
  {
@@ -4199,7 +4199,7 @@ export const products = [
     "mrp": 45
    }
   ],
-  "image": null,
+  "image": "/products/karna-thaila.webp",
   "imageBg": null
  },
  {
@@ -4281,7 +4281,7 @@ export const products = [
     "mrp": 6115
    }
   ],
-  "image": null,
+  "image": "/products/ksheerabala-taila.webp",
   "imageBg": null
  },
  {
@@ -4781,7 +4781,7 @@ export const products = [
     "mrp": 1020
    }
   ],
-  "image": null,
+  "image": "/products/triphaladi-taila.webp",
   "imageBg": null
  },
  {
