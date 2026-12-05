@@ -6,7 +6,6 @@ import { healthNeeds } from "../data/catalog";
 import { consultLink } from "../utils/whatsapp";
 import { SHOP } from "../config";
 import drPhoto from "../assets/dr-anchan.jpg";
-import gmp from "../assets/gmp.png";
 import ayush from "../assets/ayush.png";
 
 const MODES = ["Clinic visit at Padubidri", "Phone call", "WhatsApp video call"];
@@ -43,7 +42,6 @@ export default function Consult() {
             <img src={drPhoto} alt="Dr. N. T. Anchan at his Ayurvedic clinic" />
             <div className="consult-seals">
               <img src={ayush} alt="AYUSH Federation of India – Karnataka" />
-              <img src={gmp} alt="GMP certified" />
             </div>
           </div>
 
