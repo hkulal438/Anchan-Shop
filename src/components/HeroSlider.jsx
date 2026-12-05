@@ -6,6 +6,7 @@ import doctorPhoto from "../assets/hero/doctor.webp";
 import harmonyBanner from "../assets/hero/harmony-banner.webp";
 import familyPhoto from "../assets/hero/family.webp";
 import digestiveBanner from "../assets/hero/digestive-banner.webp";
+import painBalmBanner from "../assets/hero/pain-balm-banner.webp";
 
 const DURATION = 7000; // ms each slide stays
 
@@ -31,6 +32,12 @@ const SLIDES = [
     theme: "banner",
     banner: harmonyBanner,
     title: "Ayurvedic Harmony in Green Nature",
+  },
+  {
+    id: "pain-balm",
+    theme: "banner",
+    banner: painBalmBanner,
+    title: "Anchan Pain Balm – Relief from Everyday Pains",
   },
   {
     id: "doctor",
