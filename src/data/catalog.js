@@ -122,7 +122,7 @@ export const healthNeeds = [
   },
   {
     "id": "mind",
-    "name": "Mind & Memory",
+    "name": "Brain & Memory",
     "count": 21
   },
   {
