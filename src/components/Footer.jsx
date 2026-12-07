@@ -4,6 +4,9 @@ import { Link } from "react-router-dom";
 import logo from "../assets/logo.png";
 import gmp from "../assets/gmp.png";
 import ayush from "../assets/ayush.png";
+import ayushDept from "../assets/certs/ayush.webp";
+import kvib from "../assets/certs/kvib.webp";
+import iso from "../assets/certs/iso.webp";
 import Icon, { WhatsAppIcon } from "./Icons";
 import { SHOP } from "../config";
 
@@ -185,6 +188,9 @@ export default function Footer() {
             <div className="ft-badges">
               <span className="ft-seal"><img src={gmp} alt="GMP certified" /></span>
               <span className="ft-seal"><img src={ayush} alt="Member, AYUSH Federation of India – Karnataka" /></span>
+              <span className="ft-seal"><img src={ayushDept} alt="Department of AYUSH, Ministry of Health & Family Welfare, Government of India" /></span>
+              <span className="ft-seal"><img src={kvib} alt="Karnataka State Khadi and Village Industries Board" /></span>
+              <span className="ft-seal"><img src={iso} alt="ISO 9001:2008 certified company" /></span>
             </div>
           </div>
         </div>
