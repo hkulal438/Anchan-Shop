@@ -2040,7 +2040,7 @@ export const products = [
     "mrp": 205
    }
   ],
-  "image": null,
+  "image": "/products/amritottara-churna.webp",
   "imageBg": null
  },
  {
@@ -2184,7 +2184,7 @@ export const products = [
     "mrp": 1250
    }
   ],
-  "image": null,
+  "image": "/products/ashwagandha-churna.webp",
   "imageBg": null
  },
  {
@@ -2421,7 +2421,7 @@ export const products = [
     "mrp": 1640
    }
   ],
-  "image": null,
+  "image": "/products/dashanga-lepa-churna.webp",
   "imageBg": null
  },
  {
@@ -2456,7 +2456,7 @@ export const products = [
     "mrp": 1085
    }
   ],
-  "image": null,
+  "image": "/products/amalaki-churna.webp",
   "imageBg": null
  },
  {
@@ -2489,7 +2489,7 @@ export const products = [
     "mrp": 940
    }
   ],
-  "image": null,
+  "image": "/products/eladi-churna.webp",
   "imageBg": null
  },
  {
@@ -2595,7 +2595,7 @@ export const products = [
     "mrp": 1250
    }
   ],
-  "image": null,
+  "image": "/products/kachuradi-churna.webp",
   "imageBg": null
  },
  {
@@ -2702,7 +2702,7 @@ export const products = [
     "mrp": 1090
    }
   ],
-  "image": null,
+  "image": "/products/laghusootha-mishrana.webp",
   "imageBg": null
  },
  {
@@ -2797,7 +2797,7 @@ export const products = [
     "mrp": 1020
    }
   ],
-  "image": null,
+  "image": "/products/pushyanuga-churna.webp",
   "imageBg": null
  },
  {
@@ -2834,7 +2834,7 @@ export const products = [
     "mrp": 1425
    }
   ],
-  "image": null,
+  "image": "/products/sithopaladi-churna.webp",
   "imageBg": null
  },
  {
@@ -2872,7 +2872,7 @@ export const products = [
     "mrp": 1235
    }
   ],
-  "image": null,
+  "image": "/products/talisadi-churna.webp",
   "imageBg": null
  },
  {
@@ -2912,7 +2912,7 @@ export const products = [
     "mrp": 1130
    }
   ],
-  "image": null,
+  "image": "/products/triphala-churna.webp",
   "imageBg": null
  },
  {
@@ -2946,7 +2946,7 @@ export const products = [
     "mrp": 570
    }
   ],
-  "image": null,
+  "image": "/products/vaishwanara-churna.webp",
   "imageBg": null
  },
  {
