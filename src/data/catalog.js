@@ -13,6 +13,11 @@ export const categories = [
     "count": 28
   },
   {
+    "id": "bhasma",
+    "name": "Bhasma",
+    "count": 15
+  },
+  {
     "id": "taila",
     "name": "Taila & Oils",
     "count": 34
@@ -63,72 +68,72 @@ export const healthNeeds = [
   {
     "id": "heart",
     "name": "Heart & Blood Pressure",
-    "count": 7
+    "count": 8
   },
   {
     "id": "respiratory",
     "name": "Cough & Asthma",
-    "count": 35
+    "count": 42
   },
   {
     "id": "diabetes",
     "name": "Diabetic Wellness",
-    "count": 27
+    "count": 34
   },
   {
     "id": "digestion",
     "name": "Digestive Wellness",
-    "count": 65
+    "count": 70
   },
   {
     "id": "eye-ent",
     "name": "Eye, Ear & Head",
-    "count": 18
+    "count": 21
   },
   {
     "id": "fever",
     "name": "Fever & Infections",
-    "count": 37
+    "count": 41
   },
   {
     "id": "hair",
     "name": "Hair Wellness",
-    "count": 11
+    "count": 12
   },
   {
     "id": "immunity",
     "name": "Immunity & Strength",
-    "count": 41
+    "count": 43
   },
   {
     "id": "joints",
     "name": "Joint & Pain Relief",
-    "count": 53
+    "count": 58
   },
   {
     "id": "urinary",
     "name": "Kidney & Urinary",
-    "count": 21
+    "count": 27
   },
   {
     "id": "liver",
     "name": "Liver Wellness",
-    "count": 14
+    "count": 19
   },
   {
     "id": "men",
     "name": "Men's Wellness",
-    "count": 23
+    "count": 24
   },
   {
     "id": "mind",
     "name": "Brain & Memory",
-    "count": 21
+    "count": 22
   },
   {
     "id": "piles",
     "name": "Piles Care",
-    "count": 27
+    "count": 28
   },
   {
     "id": "postnatal",
@@ -138,22 +143,22 @@ export const healthNeeds = [
   {
     "id": "women",
     "name": "Women's Wellness",
-    "count": 26
+    "count": 30
   },
   {
     "id": "skin",
     "name": "Skin Wellness",
-    "count": 40
+    "count": 45
   },
   {
     "id": "oral",
     "name": "Tooth & Oral Care",
-    "count": 9
+    "count": 10
   },
   {
     "id": "weight",
     "name": "Weight Management",
-    "count": 24
+    "count": 28
   }
 ];
 
@@ -2983,6 +2988,512 @@ export const products = [
    {
     "size": "1kg",
     "mrp": 1165
+   }
+  ],
+  "image": null,
+  "imageBg": null
+ },
+ {
+  "id": "abhraka-bhasma",
+  "name": "Abhraka Bhasma",
+  "category": "bhasma",
+  "reference": "Ayurvedic Formulary of India",
+  "proprietary": false,
+  "short": "Neurological diseases, Diabetes mellitus, Digestive impairements",
+  "indication": "Vatavyadhi (Neurological diseases), Prameha (Diabetes mellitus), Agnimandya (Digestive impairements), Grahani ((Malabsorption Syndrome - Irritable / Inflammatory bowel diseases), Kasa – svasa (Respiratory diseases with cough and Dyspnea), Pandu (Anemia), Kesa Patana (Hair fall), Jara (Geriatric diseases), Napumsaka (Infertility) and usefull in all chronic diseases as Rasayana",
+  "ingredients": "",
+  "needs": [
+   "respiratory",
+   "diabetes",
+   "digestion",
+   "hair",
+   "immunity",
+   "joints"
+  ],
+  "packs": [
+   {
+    "size": "5g"
+   },
+   {
+    "size": "10g"
+   },
+   {
+    "size": "50g"
+   },
+   {
+    "size": "100g"
+   },
+   {
+    "size": "250g"
+   }
+  ],
+  "image": null,
+  "imageBg": null
+ },
+ {
+  "id": "karpoora-shila-bhasma-godanti-bhasma",
+  "name": "Karpoora Shila Bhasma / Godanti Bhasma",
+  "category": "bhasma",
+  "reference": "Ayurveda Sara Sangraha",
+  "proprietary": false,
+  "short": "Fever, Burning sensation, Vomiting",
+  "indication": "Jvara (Fever), Daha (Burning sensation), Vanti (Vomiting), Shirashula (Head ache), Sveta Pradara (Leucorrhea), Raktapradara (Menorrhagia), Kasa- Svas (Respiratory diseases with cough and Dyspnea)",
+  "ingredients": "",
+  "needs": [
+   "respiratory",
+   "fever",
+   "joints",
+   "women",
+   "oral"
+  ],
+  "packs": [
+   {
+    "size": "50g"
+   },
+   {
+    "size": "100g"
+   },
+   {
+    "size": "250g"
+   },
+   {
+    "size": "500g"
+   },
+   {
+    "size": "1kg"
+   }
+  ],
+  "image": null,
+  "imageBg": null
+ },
+ {
+  "id": "kaseesa-bhasma",
+  "name": "Kaseesa Bhasma",
+  "category": "bhasma",
+  "reference": "Ayurvedic Formulary of India",
+  "proprietary": false,
+  "short": "Anemia, Disorders of Spleen, Wound",
+  "indication": "Pandu (Anemia), PlihaRoga (Disorders of Spleen), Vrana (Wound), Visarpa (Herpes), Shvitra (Vitiligo), Kastartava (Dysmenorrhea), Netraroga (Eye diseases)",
+  "ingredients": "",
+  "needs": [
+   "eye-ent",
+   "liver",
+   "women",
+   "skin"
+  ],
+  "packs": [
+   {
+    "size": "5g"
+   },
+   {
+    "size": "10g"
+   },
+   {
+    "size": "50g"
+   },
+   {
+    "size": "100g"
+   }
+  ],
+  "image": null,
+  "imageBg": null
+ },
+ {
+  "id": "kukkutanda-twak-bhasma",
+  "name": "Kukkutanda Twak Bhasma",
+  "category": "bhasma",
+  "reference": "Ayurveda Sara Sangraha",
+  "proprietary": false,
+  "short": "Diabetes mellitus, Urinary tract infections, Aphrodisiac",
+  "indication": "Prameha (Diabetes mellitus) ,Mutraroga (Urinary tract infections), Vajikarana (Aphrodisiac), Rasayana (Rejuvenator), Pradara (Leucorrhea /Menorrhagia)",
+  "ingredients": "",
+  "needs": [
+   "diabetes",
+   "fever",
+   "immunity",
+   "urinary",
+   "men",
+   "women",
+   "skin"
+  ],
+  "packs": [
+   {
+    "size": "5g"
+   },
+   {
+    "size": "10g"
+   },
+   {
+    "size": "50g"
+   },
+   {
+    "size": "100g"
+   }
+  ],
+  "image": null,
+  "imageBg": null
+ },
+ {
+  "id": "loha-bhasma",
+  "name": "Loha Bhasma",
+  "category": "bhasma",
+  "reference": "Ayurvedic Formulary of India",
+  "proprietary": false,
+  "short": "Anemia, Jaundice, Abdominal enlargement due to Disorders of Liver and spleen",
+  "indication": "Pandu (Anemia), Kamala (Jaundice), Udara (Abdominal enlargement due to Disorders of Liver and spleen) , Atisara (Diarrhea), Amlapitta (Dyspepsia), Krimi (Helminthiasis), Medodosha (Obsity), Prameha (Diabetic mellitus / Renal diseases)",
+  "ingredients": "",
+  "needs": [
+   "diabetes",
+   "digestion",
+   "urinary",
+   "liver",
+   "weight"
+  ],
+  "packs": [
+   {
+    "size": "5g"
+   },
+   {
+    "size": "10g"
+   },
+   {
+    "size": "50g"
+   },
+   {
+    "size": "100g"
+   },
+   {
+    "size": "1kg"
+   }
+  ],
+  "image": null,
+  "imageBg": null
+ },
+ {
+  "id": "mandoora-bhasma",
+  "name": "Mandoora Bhasma",
+  "category": "bhasma",
+  "reference": "Ayurvedic Formulary of India",
+  "proprietary": false,
+  "short": "Anemia, Jaundice, Spleen disorders",
+  "indication": "Rakta Kshaya -Pandu (Anemia), Kamala (Jaundice), Pliha Vriddhi (Spleen disorders), Yakrit Vriddhi ((Liver disorders)",
+  "ingredients": "",
+  "needs": [
+   "liver"
+  ],
+  "packs": [
+   {
+    "size": "5g"
+   },
+   {
+    "size": "10g"
+   },
+   {
+    "size": "50g"
+   },
+   {
+    "size": "100g"
+   },
+   {
+    "size": "250g"
+   }
+  ],
+  "image": null,
+  "imageBg": null
+ },
+ {
+  "id": "pravala-bhasma",
+  "name": "Pravala Bhasma",
+  "category": "bhasma",
+  "reference": "Rasa Tarangini",
+  "proprietary": false,
+  "short": "Improves appetite and digestion, Eye diseases, Emaciation",
+  "indication": "Deepana- Pachana (Improves appetite and digestion), Drishti Roga (Eye diseases), Kshaya (Emaciation), Kasa (Respiratory diseases with cough) , Rakta Pitta (Bleeding disorders like Bleeding from Gastro intestinal tract , Nose bleeding , Piles with bleeding , Menorrhagia)",
+  "ingredients": "",
+  "needs": [
+   "respiratory",
+   "digestion",
+   "eye-ent",
+   "piles",
+   "weight"
+  ],
+  "packs": [
+   {
+    "size": "5g"
+   },
+   {
+    "size": "10g"
+   },
+   {
+    "size": "50g"
+   },
+   {
+    "size": "100g"
+   }
+  ],
+  "image": null,
+  "imageBg": null
+ },
+ {
+  "id": "shankha-bhasma",
+  "name": "Shankha Bhasma",
+  "category": "bhasma",
+  "reference": "Ayurvedic Formulary of India",
+  "proprietary": false,
+  "short": "Improves appetite and digestion, Malabsorption Syndrome - Irritable / Inflammatory bowel diseases, Dyspepsia",
+  "indication": "Agnimandya (Improves appetite and digestion), Grahani(Malabsorption Syndrome - Irritable / Inflammatory bowel diseases), Amlapitta (Dyspepsia), ParinamaShula (Abdominal pain),YakritPliha Vriddhi ( Disorders of Liver and spleen)",
+  "ingredients": "",
+  "needs": [
+   "digestion",
+   "joints",
+   "liver"
+  ],
+  "packs": [
+   {
+    "size": "5g"
+   },
+   {
+    "size": "10g"
+   },
+   {
+    "size": "50g"
+   },
+   {
+    "size": "100g"
+   },
+   {
+    "size": "250g"
+   },
+   {
+    "size": "500g"
+   },
+   {
+    "size": "1kg"
+   }
+  ],
+  "image": null,
+  "imageBg": null
+ },
+ {
+  "id": "shringa-bhasma",
+  "name": "Shringa Bhasma",
+  "category": "bhasma",
+  "reference": "Ayurvedic Formulary of India",
+  "proprietary": false,
+  "short": "Respiratory diseases with cough and dyspnea, Pleural effusion, Chest pain",
+  "indication": "Kasa – Svasa (Respiratory diseases with cough and dyspnea) , Urastoya (Pleural effusion) , Hritshula (Chest pain)",
+  "ingredients": "",
+  "needs": [
+   "respiratory",
+   "joints"
+  ],
+  "packs": [
+   {
+    "size": "5g"
+   },
+   {
+    "size": "10g"
+   },
+   {
+    "size": "50g"
+   },
+   {
+    "size": "100g"
+   },
+   {
+    "size": "250g"
+   }
+  ],
+  "image": null,
+  "imageBg": null
+ },
+ {
+  "id": "spatika-bhasma",
+  "name": "Spatika Bhasma",
+  "category": "bhasma",
+  "reference": "Ayurvedic Formulary of India",
+  "proprietary": false,
+  "short": "Wound, Vitiligo, Herpes",
+  "indication": "Vrana (Wound), Svitra (Vitiligo), Visarpa (Herpes)",
+  "ingredients": "",
+  "needs": [
+   "skin"
+  ],
+  "packs": [
+   {
+    "size": "5g"
+   },
+   {
+    "size": "10g"
+   },
+   {
+    "size": "50g"
+   },
+   {
+    "size": "100g"
+   }
+  ],
+  "image": null,
+  "imageBg": null
+ },
+ {
+  "id": "swarna-makshika-bhasma",
+  "name": "Swarna Makshika Bhasma",
+  "category": "bhasma",
+  "reference": "Ayurvedic Formulary of India",
+  "proprietary": false,
+  "short": "Anemia, Edema, Diabetes mellitus / Renal diseases",
+  "indication": "Pandu (Anemia), Sotha (Edema), Prameha (Diabetes mellitus / Renal diseases), JirnaJvara (Chronic fevers), Rajayakshma (Chronic respiratory disease with Cachexia like COPD, Tuberculosis), Anidra( Insomnia)",
+  "ingredients": "",
+  "needs": [
+   "respiratory",
+   "diabetes",
+   "fever",
+   "urinary",
+   "mind"
+  ],
+  "packs": [
+   {
+    "size": "5g"
+   },
+   {
+    "size": "10g"
+   },
+   {
+    "size": "50g"
+   },
+   {
+    "size": "100g"
+   }
+  ],
+  "image": null,
+  "imageBg": null
+ },
+ {
+  "id": "tamra-bhasma",
+  "name": "Tamra Bhasma",
+  "category": "bhasma",
+  "reference": "Ayurvedic Formulary of India",
+  "proprietary": false,
+  "short": "Obesity/ Hyperlipidemia, Edema, Anemia",
+  "indication": "Udara Roga (Abdominal distenstion due to Liver / Cardiac / Renal diseases/ Malignancies / Infections), Sthaulya (Obesity/ Hyperlipidemia), Sotha (Edema), Pandu (Anemia), Vataroga (Neurological diseases), Rajayakshma (Chronic respiratory disease with Cachexia like COPD, Tuberculosis) , Kasa-Svasa (Respiratory diseases with Cough and Dyspnea) , Netraroga (Eye diseases), Kustha (Skin diseases), Parinama Shula (Pain abdomen), Gulma (Lump /Tumor ), Meha (Diabetes /Renal diseases), Kshaya (Emaciation due to chronic diseases) , Grahani(Malabsorption Syndrome - Irritable / Inflammatory bowel diseases)",
+  "ingredients": "",
+  "needs": [
+   "heart",
+   "respiratory",
+   "diabetes",
+   "digestion",
+   "eye-ent",
+   "fever",
+   "joints",
+   "urinary",
+   "liver",
+   "skin",
+   "weight"
+  ],
+  "packs": [
+   {
+    "size": "5g"
+   },
+   {
+    "size": "10g"
+   },
+   {
+    "size": "50g"
+   },
+   {
+    "size": "100g"
+   }
+  ],
+  "image": null,
+  "imageBg": null
+ },
+ {
+  "id": "tankana-bhasma",
+  "name": "Tankana Bhasma",
+  "category": "bhasma",
+  "reference": "Proprietary",
+  "proprietary": true,
+  "short": "",
+  "indication": "",
+  "ingredients": "",
+  "needs": [],
+  "packs": [
+   {
+    "size": "50g"
+   },
+   {
+    "size": "100g"
+   },
+   {
+    "size": "250g"
+   },
+   {
+    "size": "500g"
+   }
+  ],
+  "image": null,
+  "imageBg": null
+ },
+ {
+  "id": "vanga-bhasma",
+  "name": "Vanga Bhasma",
+  "category": "bhasma",
+  "reference": "Ayurvedic Formulary of India",
+  "proprietary": false,
+  "short": "Respiratory diseases with Cough and Dyspnea, Obesity/ Hyperlipidemia, Emaciation due to chronic diseases",
+  "indication": "Kasa-Svasa ((Respiratory diseases with Cough and Dyspnea), Medodosa (Obesity/ Hyperlipidemia), KshayaKshaya (Emaciation due to chronic diseases), Pandu (Anemia), Prameha (Diabetes / Renal diseases), Garbhashayachyuti (Uterine Prolapse) , Sveta Pradra (Leucorrhea), Rakta Pradra (Menorrhagia) , Buddhimandata (Intellectual disability), Vrana, Svapnadosa",
+  "ingredients": "",
+  "needs": [
+   "respiratory",
+   "diabetes",
+   "urinary",
+   "women",
+   "skin",
+   "weight"
+  ],
+  "packs": [
+   {
+    "size": "5g"
+   },
+   {
+    "size": "10g"
+   },
+   {
+    "size": "50g"
+   },
+   {
+    "size": "100g"
+   }
+  ],
+  "image": null,
+  "imageBg": null
+ },
+ {
+  "id": "trivanga-bhasma",
+  "name": "Trivanga Bhasma",
+  "category": "bhasma",
+  "reference": "Ayurvedic Formulary of India",
+  "proprietary": false,
+  "short": "Diabetes mellitus / Renal diseases",
+  "indication": "Madhumeha- Prameha (Diabetes mellitus / Renal diseases)",
+  "ingredients": "",
+  "needs": [
+   "diabetes",
+   "urinary"
+  ],
+  "packs": [
+   {
+    "size": "5g"
+   },
+   {
+    "size": "10g"
+   },
+   {
+    "size": "50g"
+   },
+   {
+    "size": "100g"
    }
   ],
   "image": null,

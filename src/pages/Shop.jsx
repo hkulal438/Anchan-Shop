@@ -5,14 +5,21 @@ import Icon from "../components/Icons";
 import ProductCard from "../components/ProductCard";
 import { categories, healthNeeds, products } from "../data/catalog";
 import { categoryName, featured, needName, searchProducts } from "../data/helpers";
-import BhasmaNote from "../components/BhasmaNote";
 
 const PAGE = 24;
 
+// enquiry-only items (no price) always go to the end of a price sort
+const priceOf = (p) => p.packs[0]?.mrp;
+function byPrice(a, b) {
+  const x = priceOf(a), y = priceOf(b);
+  if (x == null || y == null) return (x == null) - (y == null) || 0;
+  return x - y;
+}
+
 const SORTS = {
   featured: { label: "Recommended", fn: (a, b) => (b.image ? 1 : 0) - (a.image ? 1 : 0) },
-  "price-asc": { label: "Price: low to high", fn: (a, b) => a.packs[0].mrp - b.packs[0].mrp },
-  "price-desc": { label: "Price: high to low", fn: (a, b) => b.packs[0].mrp - a.packs[0].mrp },
+  "price-asc": { label: "Price: low to high", fn: (a, b) => byPrice(a, b) },
+  "price-desc": { label: "Price: high to low", fn: (a, b) => byPrice(b, a) },
   name: { label: "Name: A to Z", fn: (a, b) => a.name.localeCompare(b.name) },
 };
 
@@ -76,7 +83,7 @@ export default function Shop() {
       <div className="shop-head">
         <div>
           <h1>{heading}</h1>
-          <p>{list.length} {list.length === 1 ? "product" : "products"} · prices are MRP per pack</p>
+          <p>{list.length} {list.length === 1 ? "product" : "products"} · {list.length && list.every((p) => p.packs[0]?.mrp == null) ? "price on enquiry" : "prices are MRP per pack"}</p>
         </div>
         <div className="shop-tools">
           <form
@@ -110,8 +117,6 @@ export default function Shop() {
         </div>
       </div>
 
-      {/* Bhasma is not sold online — mention it on the full list and when someone searches for it */}
-      {((!type && !need && !q) || /bhasm/i.test(q)) && <BhasmaNote />}
 
       {activeChips.length > 0 && (
         <div className="chips">

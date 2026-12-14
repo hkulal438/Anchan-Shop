@@ -89,6 +89,16 @@ export function productMeta(p) {
   const prices = (p.packs || []).map((k) => k.mrp).filter((n) => n > 0);
   const from = prices.length ? ` from ${rupees(Math.min(...prices))}` : "";
   const sizes = (p.packs || []).map((k) => k.size).join(", ");
+  if (!prices.length) {
+    // enquiry-only medicines (e.g. Bhasma): no price, enquire on WhatsApp
+    return {
+      title: `${p.name} – Enquire on WhatsApp | Anchan Ayurveda`,
+      description: clip(
+        `${p.name}${sizes ? ` (${sizes})` : ""} from ${ORG}, Padubidri. ` +
+          `${tidy(p.short || p.indication || "")}. Given after a doctor's consultation – enquire on WhatsApp.`
+      ),
+    };
+  }
   return {
     title: `${p.name} – Buy Online${from} | Anchan Ayurveda`,
     description: clip(
@@ -242,7 +252,9 @@ export function noscriptHtml(path) {
   if (p) {
     if (p.indication) lines.push(`<p>Indications: ${esc(p.indication)}</p>`);
     if (p.ingredients) lines.push(`<p>Ingredients: ${esc(p.ingredients)}</p>`);
-    if (p.packs?.length) lines.push(`<p>Packs (MRP): ${esc(p.packs.map((k) => `${k.size} ${rupees(k.mrp)}`).join(", "))}</p>`);
+    if (p.packs?.length) lines.push(p.packs.some((k) => k.mrp > 0)
+      ? `<p>Packs (MRP): ${esc(p.packs.map((k) => `${k.size} ${rupees(k.mrp)}`).join(", "))}</p>`
+      : `<p>Packs: ${esc(p.packs.map((k) => k.size).join(", "))} · price on enquiry</p>`);
   }
   lines.push(`<p>${ORG}, Dhanvantari Road, NH 66, Padubidri, Udupi, Karnataka 574111 · +91 94484 45440</p>`);
   lines.push(

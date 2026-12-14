@@ -24,6 +24,7 @@ const TYPE_COVER = {
   "arishta-asava": "amritharishta",
   taila: "bhringamalaka-taila",
   churna: "chandan-churna-bathing-powder",
+  bhasma: "loha-bhasma",
   "leha-rasayana": "chyavanaprasha-leha",
   syrups: "pusti-syrup",
   capsules: "rumovin-capsule",

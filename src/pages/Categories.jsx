@@ -3,7 +3,6 @@ import { Link } from "react-router-dom";
 
 import Icon from "../components/Icons";
 import ProductImage from "../components/ProductImage";
-import BhasmaNote from "../components/BhasmaNote";
 import { categories, healthNeeds } from "../data/catalog";
 import { productById } from "../data/helpers";
 
@@ -21,6 +20,7 @@ const TYPE_COVER = {
   "arishta-asava": "amritharishta",
   taila: "bhringamalaka-taila",
   churna: "chandan-churna-bathing-powder",
+  bhasma: "loha-bhasma",
   "leha-rasayana": "chyavanaprasha-leha",
   syrups: "pusti-syrup",
   capsules: "rumovin-capsule",
@@ -95,10 +95,6 @@ export default function Categories({ mode = "need" }) {
           </Link>
         ))}
       </section>
-
-      {mode === "type" && (
-        <div className="container cats-rx"><BhasmaNote /></div>
-      )}
 
       <section className="cats-switch">
         <div className="container">
