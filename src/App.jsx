@@ -13,6 +13,7 @@ import About from "./pages/About";
 import Categories from "./pages/Categories";
 import Consult from "./pages/Consult";
 import TrackOrder from "./pages/TrackOrder";
+import Stores from "./pages/Stores";
 import { SHOP } from "./config";
 import useSeo from "./useSeo";
 
@@ -37,6 +38,7 @@ export default function App() {
           <Route path="/about" element={<About />} />
           <Route path="/consult" element={<Consult />} />
           <Route path="/track-order" element={<TrackOrder />} />
+          <Route path="/stores" element={<Stores />} />
           <Route path="/categories" element={<Categories mode="need" />} />
           <Route path="/product-types" element={<Categories mode="type" />} />
           <Route path="*" element={<Navigate to="/" replace />} />

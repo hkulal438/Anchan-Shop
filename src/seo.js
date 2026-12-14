@@ -68,6 +68,11 @@ export const PAGES = {
     description:
       "Book a consultation with Dr. N. T. Anchan, Ayurvedic physician at Anchan Clinic, Padubidri – in person or by phone, arranged on WhatsApp.",
   },
+  "/stores": {
+    title: `Store Locator – Where to Buy Anchan Ayurveda Medicines`,
+    description:
+      "Find stores, pharmacies and clinics that stock Anchan Ayurvedic medicines in Mangalore, Udupi, Padubidri, Bangalore, Mysore, Hassan, Shimoga and more – with address, phone and map.",
+  },
   // useful to visitors, but not pages people search for
   "/checkout": { title: `Checkout | ${BRAND}`, description: "Review your cart and send your order on WhatsApp.", noindex: true },
   "/track-order": { title: `Track Your Order | ${BRAND}`, description: "Check the status of your Anchan Ayurveda order on WhatsApp.", noindex: true },

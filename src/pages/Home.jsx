@@ -12,6 +12,8 @@ import gmp from "../assets/gmp.png";
 import herbsPile from "../assets/why/herbs-pile.png";
 import bottleHD from "../assets/why/amritharishta-hd.webp";
 import { categoryPhotos } from "../data/categoryPhotos";
+import { STORE_LIST_PDF, storeCities, storeCount } from "../data/stores";
+import "../stores.css";
 import branch from "../assets/why/branch.png";
 import leaf1 from "../assets/why/leaf-1.png";
 import leaf2 from "../assets/why/leaf-2.png";
@@ -262,6 +264,32 @@ export default function Home() {
             <li><span>2</span><h3>Share your address</h3><p>Fill in your name, phone and delivery address at checkout.</p></li>
             <li><span>3</span><h3>Confirm on WhatsApp</h3><p>Your order opens in WhatsApp — send it and we confirm payment and dispatch.</p></li>
           </ol>
+        </div>
+      </section>
+
+      {/* ================= STORES ================= */}
+      <section className="st-home">
+        <div className="container st-home-inner">
+          <div>
+            <span className="st-kicker"><Icon name="pin" size={14} /> Store locator</span>
+            <h2>Our Products Are Available In These Stores</h2>
+            <p>Prefer to buy in person? Anchan medicines are stocked by trusted Ayurvedic stores, pharmacies and clinics across Karnataka, Kerala and Mumbai.</p>
+            <div className="st-stats">
+              <div><strong>{storeCount}</strong><span>stores &amp; clinics</span></div>
+              <div><strong>{storeCities.length}</strong><span>towns &amp; cities</span></div>
+            </div>
+            <div className="st-actions">
+              <Link to="/stores" className="btn btn-primary btn-lg">View Address <Icon name="arrow" size={18} /></Link>
+              <a href={STORE_LIST_PDF} target="_blank" rel="noreferrer" className="st-btn-light">Official list (PDF)</a>
+            </div>
+          </div>
+          <div className="st-cities" aria-label="Towns with Anchan stockists">
+            {storeCities.map((c) => (
+              <Link key={c.city} to={`/stores#${c.city.toLowerCase().replace(/[^a-z0-9]+/g, "-")}`} className="st-city">
+                {c.city} <b>{c.stores.length}</b>
+              </Link>
+            ))}
+          </div>
         </div>
       </section>
     </>
