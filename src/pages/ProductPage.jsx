@@ -3,7 +3,8 @@ import { Link, Navigate, useNavigate, useParams } from "react-router-dom";
 
 import Icon, { WhatsAppIcon } from "../components/Icons";
 import ProductCard from "../components/ProductCard";
-import ProductImage from "../components/ProductImage";
+import ProductGallery from "../components/ProductGallery";
+import "../benefits.css";
 import { products } from "../data/catalog";
 import { categoryName, isConsultOnly, needName, productById } from "../data/helpers";
 import { useCart } from "../context/CartContext";
@@ -47,7 +48,7 @@ export default function ProductPage() {
 
       <div className="pdp-grid">
         <div className="pdp-media">
-          <ProductImage product={product} eager />
+          <ProductGallery product={product} />
         </div>
 
         <div className="pdp-info">
