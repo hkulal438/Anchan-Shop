@@ -165,7 +165,7 @@ function productNode(p) {
     brand: { "@type": "Brand", name: "Anchan Ayurveda" },
     manufacturer: { "@type": "Organization", name: ORG, url: `${MAIN_SITE}/` },
   };
-  if (p.image) node.image = [`${SITE_URL}${p.image}`];
+  if (p.image && !p.standInImage) node.image = [`${SITE_URL}${p.image}`];
   const needs = needNames(p);
   if (needs.length) node.keywords = needs.join(", ");
   if (prices.length) {

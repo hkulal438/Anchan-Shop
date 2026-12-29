@@ -69,6 +69,8 @@ export default function ProductImage({ product, className = "", eager = false })
     return (
       <div className={`pimg pimg--photo ${className}`}>
         <img src={product.image} alt={`${product.name} – Anchan Ayurveda`} loading={eager ? "eager" : "lazy"} />
+        {/* photo borrowed from another form of the same medicine */}
+        {product.standInImage && <span className="pimg-note">Pack may look different</span>}
       </div>
     );
   }

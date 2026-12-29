@@ -6450,7 +6450,8 @@ export const products = [
     "mrp": 2720
    }
   ],
-  "image": null,
+  "image": "/products/madhuna.webp",
+  "standInImage": true,
   "imageBg": null
  },
  {
@@ -6654,7 +6655,8 @@ export const products = [
     "mrp": 3785
    }
   ],
-  "image": null,
+  "image": "/products/madhuna.webp",
+  "standInImage": true,
   "imageBg": null
  },
  {
@@ -6709,7 +6711,8 @@ export const products = [
     "mrp": 3935
    }
   ],
-  "image": null,
+  "image": "/products/manasa.webp",
+  "standInImage": true,
   "imageBg": null
  },
  {
