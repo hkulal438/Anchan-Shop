@@ -79,31 +79,37 @@ export default function ProductImage({ product, className = "", eager = false })
   const lbl = LABEL[shape];
   const lines = splitName(product.name);
   const small = lines.some((l) => l.length > 11);
+  const plain = product.category === "bhasma"; // Bhasma packs have no printed labels yet
 
   return (
     <div className={`pimg pimg--art pimg--${shape} ${className}`}>
       <svg viewBox="0 0 220 260" role="img" aria-label={product.name}>
         {SHAPES[shape]}
-        <rect x="40" y={lbl.y} width="140" height={lbl.h} rx="6" className="pi-label" />
-        <rect x="40" y={lbl.y} width="140" height="8" className="pi-label-band" />
-        {lines.map((l, i) => (
-          <text
-            key={i}
-            x="110"
-            y={lbl.y + (shape === "tin" ? 30 : 40) + i * (small ? 17 : 20) - (lines.length - 1) * 8}
-            textAnchor="middle"
-            className="pi-name"
-            style={{ fontSize: small ? 13 : 16 }}
-          >
-            {l}
-          </text>
-        ))}
-        {shape !== "tin" && (
-          <text x="110" y={lbl.y + lbl.h - 12} textAnchor="middle" className="pi-brand">
-            ANCHAN AYURVEDA
-          </text>
+        {!plain && (
+          <>
+            <rect x="40" y={lbl.y} width="140" height={lbl.h} rx="6" className="pi-label" />
+            <rect x="40" y={lbl.y} width="140" height="8" className="pi-label-band" />
+            {lines.map((l, i) => (
+              <text
+                key={i}
+                x="110"
+                y={lbl.y + (shape === "tin" ? 30 : 40) + i * (small ? 17 : 20) - (lines.length - 1) * 8}
+                textAnchor="middle"
+                className="pi-name"
+                style={{ fontSize: small ? 13 : 16 }}
+              >
+                {l}
+              </text>
+            ))}
+            {shape !== "tin" && (
+              <text x="110" y={lbl.y + lbl.h - 12} textAnchor="middle" className="pi-brand">
+                ANCHAN AYURVEDA
+              </text>
+            )}
+          </>
         )}
       </svg>
+      {plain && <span className="pimg-note">Pack photo coming soon</span>}
     </div>
   );
 }

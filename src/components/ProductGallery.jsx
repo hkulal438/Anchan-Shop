@@ -17,7 +17,7 @@ export default function ProductGallery({ product }) {
 
   useEffect(() => setI(0), [product.id]);
 
-  if (slides.length === 1) return slides[0].node;
+  if (slides.length === 1) return <div className="pgal"><div className="pgal-slide">{slides[0].node}</div></div>;
 
   const go = (n) => setI((n + slides.length) % slides.length);
 
