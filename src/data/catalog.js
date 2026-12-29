@@ -3851,7 +3851,7 @@ export const products = [
     "mrp": 705
    }
   ],
-  "image": null,
+  "image": "/products/chyavanaprasha-leha-spl.webp",
   "imageBg": null
  },
  {
@@ -3909,7 +3909,7 @@ export const products = [
     "mrp": 695
    }
   ],
-  "image": null,
+  "image": "/products/dathupusti-leha-spl.webp",
   "imageBg": null
  },
  {
