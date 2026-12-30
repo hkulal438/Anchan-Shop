@@ -2,11 +2,32 @@
   "trailingSlash": false,
   "redirects": [
     {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "anchan-shop.vercel.app"
+        }
+      ],
+      "destination": "https://shop.anchanayurveda.com/",
+      "permanent": true
+    },
+    {
       "source": "/:path*",
-      "has": [{ "type": "host", "value": "anchan-shop.vercel.app" }],
+      "has": [
+        {
+          "type": "host",
+          "value": "anchan-shop.vercel.app"
+        }
+      ],
       "destination": "https://shop.anchanayurveda.com/:path*",
       "permanent": true
     }
   ],
-  "rewrites": [{ "source": "/(.*)", "destination": "/index.html" }]
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ]
 }
