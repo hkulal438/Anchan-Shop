@@ -7,8 +7,8 @@
 
 import { categories, healthNeeds, products } from "./data/catalog.js";
 
-// Change this when the shop moves to its own domain (e.g. shop.anchanayurveda.com)
-export const SITE_URL = "https://anchan-shop.vercel.app";
+// The shop's own address (hosted on Hostinger)
+export const SITE_URL = "https://shop.anchanayurveda.com";
 // The main Anchan Ayurveda website
 export const MAIN_SITE = "https://www.anchanayurveda.com";
 
@@ -125,14 +125,14 @@ const orgNode = {
   "@type": ["Organization", "OnlineStore"],
   "@id": `${SITE_URL}/#store`,
   name: BRAND,
-  alternateName: ["Anchan Ayurveda", ORG, "Anchan Shop"],
+  alternateName: ["Anchan Shop"],
   url: `${SITE_URL}/`,
   logo: `${SITE_URL}/logo.png`,
   image: `${SITE_URL}/og-image.jpg`,
   telephone: "+91-9448445440",
   address: ADDRESS,
-  parentOrganization: { "@type": "Organization", name: ORG, url: `${MAIN_SITE}/` },
-  sameAs: [`${MAIN_SITE}/`],
+  // the company itself is described on the main website, which should rank for its name
+  parentOrganization: { "@type": "Organization", "@id": `${MAIN_SITE}/#business`, name: ORG, url: `${MAIN_SITE}/` },
   contactPoint: {
     "@type": "ContactPoint",
     telephone: "+91-9448445440",

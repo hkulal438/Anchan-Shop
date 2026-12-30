@@ -1,0 +1,28 @@
+# Anchan Ayurveda Shop - settings for Hostinger (Apache) hosting
+
+Options -MultiViews
+DirectorySlash Off
+RewriteEngine On
+
+# one address for Google: https://shop.anchanayurveda.com
+RewriteCond %{HTTP_HOST} !^shop\.anchanayurveda\.com$ [NC]
+RewriteRule ^(.*)$ https://shop.anchanayurveda.com/$1 [L,R=301]
+
+# /shop, /product/manasa ... -> their ready-made page (shop/index.html ...)
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteCond %{REQUEST_FILENAME}/index.html -f
+RewriteRule ^(.+?)/?$ $1/index.html [L]
+
+# anything else that isn't a real file -> the app
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteRule ^ index.html [L]
+
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType image/webp "access plus 7 days"
+  ExpiresByType image/jpeg "access plus 7 days"
+  ExpiresByType image/png "access plus 7 days"
+  ExpiresByType text/css "access plus 1 year"
+  ExpiresByType application/javascript "access plus 1 year"
+  ExpiresByType text/html "access plus 0 seconds"
+</IfModule>
